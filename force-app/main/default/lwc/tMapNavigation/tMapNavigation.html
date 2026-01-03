@@ -1,0 +1,34 @@
+<template>
+    <!-- Salesforce FormFactor로 모바일에서만 표시 -->
+    <template if:true={isMobileDevice}>
+        <lightning-card title="T맵 위치 안내" icon-name="action:map">
+            <div class="slds-p-around_medium">
+                
+                <!-- 주소 표시 -->
+                <template if:true={storeAddress}>
+                    <div class="slds-m-bottom_small">
+                        <p class="slds-text-body_regular">
+                            <strong>📍 가맹점 주소</strong>
+                        </p>
+                        <p class="slds-m-top_x-small slds-text-body_regular">{storeAddress}</p>
+                    </div>
+                </template>
+                
+                <!-- 커스텀 Full Width 버튼 -->
+                <button 
+                    class="custom-tmap-button slds-m-top_small"
+                    onclick={handleTmapNavigation}>
+                    🗺️ 경로 안내 시작
+                </button>
+                
+                <!-- 에러 메시지 -->
+                <template if:true={errorMessage}>
+                    <div class="slds-m-top_small">
+                        <p class="slds-text-color_error">{errorMessage}</p>
+                    </div>
+                </template>
+                
+            </div>
+        </lightning-card>
+    </template>
+</template>

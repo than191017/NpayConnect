@@ -1,0 +1,44 @@
+.guide-container {
+    background-color: #ffffff;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.guide-title {
+    color: #00C73C;
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.section-divider {
+    border: 0;
+    border-top: 2px solid #f0f0f0;
+    margin: 40px 0;
+}
+
+.w2c-form-container {
+    background-color: #f8f9fa;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+}
+
+.npay-submit-btn {
+    background-color: #00C73C;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 6px;
+    font-weight: bold;
+    width: 100%;
+    cursor: pointer;
+    font-size: 1.1rem;
+}
+
+.npay-submit-btn:hover {
+    background-color: #00a832;
+}
+
+.notice-box {
+    background-color: #f4fbf6;
+    border-radius: 8px;
+}

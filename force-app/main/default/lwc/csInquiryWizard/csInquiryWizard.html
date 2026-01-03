@@ -1,0 +1,52 @@
+<template>
+    <lightning-card title="Npay Connect 고객 지원" icon-name="standard:answer_public">
+        <div class="slds-p-around_medium">
+            <lightning-progress-indicator current-step={currentStep} type="base" variant="base" class="slds-m-bottom_medium">
+                <lightning-progress-step label="타입 선택" value="1"></lightning-progress-step>
+                <lightning-progress-step label="유형 선택" value="2"></lightning-progress-step>
+                <lightning-progress-step label="상세 내용" value="3"></lightning-progress-step>
+            </lightning-progress-indicator>
+
+            <template if:true={isStep1}>
+                <div class="slds-form-element">
+                    <label class="slds-form-element__label">CS 타입을 선택해주세요</label>
+                    <div class="slds-grid slds-gutters slds-m-top_small">
+                        <div class="slds-col">
+                            <lightning-button label="하드웨어" variant={hwVariant} onclick={selectHardware} class="slds-stretch"></lightning-button>
+                        </div>
+                        <div class="slds-col">
+                            <lightning-button label="소프트웨어" variant={swVariant} onclick={selectSoftware} class="slds-stretch"></lightning-button>
+                        </div>
+                    </div>
+                </div>
+            </template>
+
+            <template if:true={isStep2}>
+                <lightning-combobox
+                    name="type"
+                    label="세부 유형을 선택해주세요"
+                    value={selectedType}
+                    options={typeOptions}
+                    onchange={handleTypeChange}
+                    required>
+                </lightning-combobox>
+            </template>
+
+            <template if:true={isStep3}>
+                <lightning-textarea
+                    label="문의 내용"
+                    placeholder="상세 내용을 입력하시면 FAQ를 찾아드립니다."
+                    value={description}
+                    onchange={handleDescriptionChange}
+                    class="slds-m-top_small"
+                    required>
+                </lightning-textarea>
+            </template>
+
+            <div class="slds-m-top_large slds-grid slds-grid_align-spread">
+                <lightning-button label="이전" onclick={goBack} disabled={isFirstStep}></lightning-button>
+                <lightning-button label={nextButtonLabel} variant="brand" onclick={goNext} disabled={isNextDisabled}></lightning-button>
+            </div>
+        </div>
+    </lightning-card>
+</template>

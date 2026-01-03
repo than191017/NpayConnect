@@ -1,0 +1,33 @@
+/* 커스텀 버튼 스타일 - Full Width */
+.custom-tmap-button {
+    width: 100%;
+    padding: 1rem 1rem;
+    background-color: #0176d3;
+    color: white;
+    border: none;
+    border-radius: 0.25rem;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    min-height: 48px;
+    display: block;
+}
+
+.custom-tmap-button:hover {
+    background-color: #014486;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.custom-tmap-button:active {
+    background-color: #032d60;
+    transform: scale(0.98);
+}
+
+.custom-tmap-button:disabled {
+    background-color: #c9c9c9;
+    cursor: not-allowed;
+    opacity: 0.6;
+}

@@ -1,0 +1,439 @@
+<template>
+    <div class="guide-container slds-p-around_medium">
+        
+        <section class="guide-section slds-m-bottom_xx-large">
+            <div class="header-section slds-m-bottom_large">
+                <h1 class="guide-title">Npay connect [이용 가이드]</h1>
+                <p class="guide-subtitle">고객과 우리 매장, 이제 커넥트 하나로 연결됩니다.</p>
+            </div>
+
+            <div class="notice-box slds-p-around_medium slds-m-bottom_medium">
+                <p class="notice-title">▲ 스마트 플레이스 로그인을 꼭 진행해주세요!</p>
+                <p class="notice-text">네이버 지도에 커넥트 이용 매장은 별도의 뱃지가 표시될 예정입니다.</p>
+                <p class="notice-text">스마트 플레이스 로그인을 기준으로 표기되니 꼭 로그인을 진행해주세요.</p>
+                <p><strong>Npay connect 고객센터: 1551-1784</strong> 운영 시간: (평일) 오전 9시 - 오후 6시</p>
+            </div>
+
+            <lightning-accordion allow-multiple-sections-open active-section-name="step1">
+    
+                    <lightning-accordion-section name="step1" label="01. 시작하기">
+                            <div class="slds-p-around_small">
+                                
+                                <p><strong>1. 기기 전원 ON</strong></p>
+                                <br/>
+                                <p>Npay connect의 좌측 상단 전원 버튼을 3초 이상 눌러주세요. 전원이 켜진 상태에서 좌측 상단 버튼을 2초 이상 누르면 [전원 끄기] 및 [다시 시작]이 가능합니다.</p>
+                                <br/>
+                                <ul class="slds-list_dotted">
+                                    <li>전원이 켜지면서 Npay connect 앱이 자동 실행됩니다.</li>
+                                    <li><strong>와이파이 연결:</strong> 안정적인 사용을 위해 비밀번호가 설정된 5G의 와이파이를 이용해주세요. (티오더 전용 공유기가 아닌 다른 공유기의 와이파이를 이용해주세요.)</li>
+                                    <li><strong>자동 업데이트 및 재부팅:</strong> 업데이트 반영을 위해 와이파이 연결 후 <strong>반드시 커넥트 기기를 재부팅</strong>해주세요. 이 부분이 누락되어 발생하는 문의가 많으니 꼭 확인 부탁드립니다. :)</li>
+                                </ul>
+                                <br/>
+
+                                <p><strong>2. 매장 정보 입력하기</strong></p>
+                                <br/>
+                                <p>Npay connect로 등록된 매장의 [사업자등록번호, 매장 고유번호, 휴대전화번호]를 입력해주세요. 등록된 매장만 이용이 가능합니다.</p>
+                                <div class="aside-box slds-m-top_small slds-p-around_small">
+                                    <p>❓ <strong>매장고유번호는 어떻게 확인하나요?</strong></p>
+                                    <p>등록된 VAN대리점을 통해서 발급받을 수 있습니다.</p>
+                                </div>
+                                <br/>
+
+                                <p><strong>3. 연결 기기(포스 또는 카드 단말기) 선택하기</strong></p>
+                                <br/>
+                                <p>Npay connect와 연결하고자 하는 기기를 선택해주세요.</p>
+                                <ul class="slds-list_dotted">
+                                    <li><strong>포스:</strong> 포스에 멀티패드를 연결했던 방법으로 Npay connect를 연결해주세요.</li>
+                                    <li><strong>카드 단말기:</strong> 포스를 사용하지 않고 CAT 단말기/결제 단말기 등을 통해 결제하는 경우, 카드 단말기에 멀티패드를 연결했던 방법으로 연결해주세요.</li>
+                                    <li>카드 단말기 연결 시 쿠폰, N주문 등 일부 기능이 제한될 수 있습니다.</li>
+                                </ul>
+                                <p class="slds-m-top_x-small"><a href="#">포스 및 카드 단말기 상세 연결 방법 ></a></p>
+                                <br/>
+
+                                <p><strong>4. 스마트플레이스 로그인하기</strong></p>
+                                <br/>
+                                <p>Npay connect에 연결할 업체를 보유한 네이버 계정으로 로그인합니다. 초반 기기 세팅(wifi, 매장정보, 약관동의 등)을 완료하면 로그인 화면이 나타납니다.</p>
+                                <div class="aside-box slds-m-top_small slds-p-around_small">
+                                    <p>❓ <strong>로그인이 안 돼요. 또는 비밀번호를 잊어버렸어요.</strong></p>
+                                    <p>스마트플레이스 홈페이지에서 비밀번호 찾기를 진행해주세요. (로그인 버튼 클릭 → 하단 비밀번호 찾기 클릭)</p>
+                                </div>
+                                <br/>
+
+                                <p><strong>업체 연결하기</strong></p>
+                                <br/>
+                                <p>연결을 원하는 업체를 선택한 후 [다음] 버튼을 눌러주세요. 업체는 단말기당 1개만 선택할 수 있으며, 여러 단말기를 사용하신다면 각 단말기마다 같은 업체를 연결해야 합니다.</p>
+                                <div class="aside-box slds-m-top_small slds-p-around_small">
+                                    <p>❓ <strong>리스트에 업체가 보이지 않아요. 또는 다른 업체로 연결하고 싶어요.</strong></p>
+                                    <p>리스트 하단이나 화면의 QR을 스캔하여 주인 권한을 획득하거나 새로운 업체를 등록할 수 있습니다. 우측 상단 [새로고침]으로 리스트를 다시 불러올 수 있습니다.</p>
+                                    <p class="slds-m-top_x-small">
+                                        <a href="#">주인 권한 획득 방법 ></a> | <a href="#">신규 업체 등록 방법 ></a>
+                                    </p>
+                                </div>
+                                <br/>
+
+                                <p><strong>결제 시점 설정하기</strong></p>
+                                <br/>
+                                <p>업종이 음식점이나 카페일 경우와 그 외 업종에 따라 선택 화면이 다르게 나타납니다. 운영 방식에 맞춰 [다음]을 눌러주세요.</p>
+                                <div class="aside-box slds-m-top_small slds-p-around_small">
+                                    <p>❓ <strong>결제 중 키워드 리뷰 화면이 보이지 않아요.</strong></p>
+                                    <p>[주문하면서 결제도 함께 해요] 또는 [입장하면서 결제를 먼저 해요]를 선택한 경우, 고객이 이용 전 결제하므로 키워드 리뷰를 입력할 수 없습니다.</p>
+                                </div>
+                                <br/>
+
+                                <p><strong>N주문 설정하기</strong></p>
+                                <br/>
+                                <p>서비스와 방법을 모두 선택해야 설정이 완료됩니다. 설정 시 커넥트에서 키오스크처럼 주문과 결제를 대신 받을 수 있습니다.</p>
+                                <br/>
+                                <p><strong>4-1. N주문 서비스 설정</strong></p>
+                                <p>사용하실 서비스를 선택하세요. '플레이스 노출 중' 뱃지가 붙은 서비스는 이미 사용 중인 서비스입니다. 동일한 서비스를 사용하시려면 뱃지가 있는 것을 선택하세요.</p>
+                                <br/>
+                                <p><strong>4-2. N주문 방법 설정</strong></p>
+                                <ul class="slds-list_dotted">
+                                    <li><strong>매장 주문 셀프 서빙형:</strong> 카페, 패스트푸드 등 조리 완료 후 손님이 직접 픽업하는 경우입니다.</li>
+                                    <li><strong>포장 주문:</strong> 포장할 음식을 주문할 때 사용합니다.</li>
+                                </ul>
+                                <p class="slds-m-top_x-small">* 설정 방법에 따라 대기화면 예시 이미지가 다르게 노출됩니다.</p>
+                                <div class="aside-box slds-m-top_small slds-p-around_small">
+                                    <p>❓ <strong>주문 서비스 또는 상품이 보이지 않아요.</strong></p>
+                                    <p>등록된 상품이 없거나 사용 불가능 상태입니다. QR을 스캔하여 상품을 등록하거나 설정을 변경하세요.</p>
+                                </div>
+                                <div class="aside-box slds-m-top_small slds-p-around_small">
+                                    <p>❓ <strong>주문 서비스가 "검수 중"이거나 "사용 불가"로 보여요.</strong></p>
+                                    <p>검수 중일 때는 사용할 수 없습니다. [내 주문 상품이 궁금하다면?] 옆 QR을 스캔하여 설정이나 메뉴, 주문 시간 등을 변경할 수 있습니다.</p>
+                                </div>
+                                <br/>
+
+                                <p><strong>플레이스 쿠폰 설정하기</strong></p>
+                                <br/>
+                                <p>결제 시 사용 가능한 쿠폰 유형을 선택하세요. 이전에 쿠폰을 발행한 적이 있다면 현재 보유 중이지 않아도 설정이 가능합니다.</p>
+                                <div class="aside-box slds-m-top_small slds-p-around_small">
+                                    <p>❓ <strong>쿠폰이 보이지 않거나 설정을 바꾸고 싶어요.</strong></p>
+                                    <p>발행된 쿠폰이 없는 경우 노출되지 않습니다. [내 업체 쿠폰이 궁금하다면?] QR을 스캔하여 새로 발행하거나 설정을 변경하세요.</p>
+                                    <p class="slds-m-top_x-small"><a href="#">쿠폰 만드는 방법 영상 보기 ></a></p>
+                                </div>
+                                <br/>
+
+                                <p><strong>플레이스 리뷰 설정 및 연결 완료</strong></p>
+                                <br/>
+                                <p>[사용하기] 버튼을 누르면 결제 즉시 고객의 키워드 리뷰를 받을 수 있습니다. 모든 과정을 마치면 스마트플레이스 연결이 완료됩니다.</p>
+
+                            </div>
+                        </lightning-accordion-section>
+
+                    <lightning-accordion-section name="step2" label="02. 포스/결제단말기 연결 및 설치">
+                            <div class="slds-p-around_small">
+                                <p><strong>1. POS사 연결</strong></p>
+                                <br/>
+                                <ul class="slds-list_dotted">
+                                    <li><strong>주요 사항:</strong> 멀티패드로 사용 시 기존 서명패드를 제거하고 연결하세요. 멀티패드를 이미 쓰고 있다면 설정 변경 없이 바로 연결됩니다.</li>
+                                    <li><strong>오케이포스/이지포스:</strong> 연동 준비 중이므로 [카드단말기]로 연결해 주세요.</li>
+                                    <li><strong>페이앤포스 설정:</strong> 커넥트 화면에서 [포스] 선택 후, 동일 네트워크 확인 → 포스 [설정 > Npay 커넥트]에서 [연결하기] → IP 주소 선택 → 6자리 숫자 입력을 진행합니다.</li>
+                                </ul>
+                                <br/>
+
+                                <p><strong>OK POS 설정 (NICE / KIS)</strong></p>
+                                <br/>
+                                <p>권장 버전: NICE P20251027XX 이상 / KIS P20251218XX 이상</p>
+                                <ul class="slds-list_dotted">
+                                    <li>동봉된 케이블을 전원선 우측 시리얼 포트에 연결합니다.</li>
+                                    <li><strong>환경설정 > 사인패드:</strong> 속도 [115200], 기종 [다중결제지원(IC/간편)] 설정 후 저장.</li>
+                                    <li><strong>환경설정 > QR스캐너:</strong> 형태 [NICE는 NS-300QN / KIS는 SP-400/420], 속도 [115200] 설정 후 저장.</li>
+                                    <li><strong>주의:</strong> 반드시 커넥트가 켜진 상태에서 포스 프로그램을 재시작해야 상호인증이 진행됩니다.</li>
+                                </ul>
+                                <br/>
+
+                                <p><strong>이지포스 설정</strong></p>
+                                <br/>
+                                <p>권장 버전: 안드로이드 0178 이상 / 윈도우 4.5.12.1 이상</p>
+                                <ul class="slds-list_dotted">
+                                    <li><strong>물리 연결:</strong> 시리얼 포트에 케이블 연결 또는 RJ9 선(PAD-커넥트, CAT-이지포스)으로 연결합니다.</li>
+                                    <li><strong>안드로이드:</strong> POS장치 설정 앱에서 해당 시리얼포트에 [115200 / 서명패드] 설정.</li>
+                                    <li><strong>윈도우:</strong> 장비 페이지에서 시리얼 포트, 속도 [115200], 사인패드 종류 [EP 762R] 선택.</li>
+                                    <li>포스 프로그램 재시작 시 커넥트가 켜져 있어야 무결성 검사가 성공합니다.</li>
+                                </ul>
+                                <br/>
+
+                                <p><strong>2. 결제 단말기 연결 및 펌웨어 업데이트</strong></p>
+                                <br/>
+                                <p>페이스사인 등 기능 사용을 위해 반드시 최신 버전으로 업데이트하세요.</p>
+                                <ul class="slds-list_dotted">
+                                    <li><strong>나이스 (NC-8000/7000):</strong> [특수기능] → 비번 [2187] → [0.TMS업그레이드] → [입력] → 프로그램 번호 [001] 입력 후 진행.</li>
+                                    <li><strong>KICC (TS-114A 등):</strong> [특수] → [4.TMS] → [2.P/G 다운로드] → 프로그램 버전 [0069] 입력 후 진행.</li>
+                                    <li><strong>KIS (KIS-1421 등):</strong> [자동 TMS] 부팅 시 [0.지금] 선택 또는 [수동 TMS] [기능] → [2.TMS] → 비번 [000000] 입력 후 진행.</li>
+                                </ul>
+                                <br/>
+
+                                <p><strong>멀티(서명)패드 설정 방법</strong></p>
+                                <br/>
+                                <ul class="slds-list_dotted">
+                                    <li><strong>나이스:</strong> [정정] → 비번 [6423] → [9.부가기능2] → [1.서명패드] → 사용 [1.사용], 속도 [4.115200] 설정 후 상호인증 및 암호키 다운로드 진행.</li>
+                                    <li><strong>KICC:</strong> 가맹점 정보 다운로드 후 커넥트와 케이블 연결. 상단에 [Npay con] 문구가 뜨면 완료.</li>
+                                    <li><strong>KIS:</strong> [기능] → [1.사용자 설정] → [6.전용가맹점] → [0.간편가맹점] → [원터치 결제] 사용 설정.</li>
+                                </ul>
+                                <br/>
+
+                                <p><strong>3. 하단 플레이트 부착</strong></p>
+                                <br/>
+                                <p>Npay connect의 지지력 강화를 위해 동봉된 하단 플레이트를 본체와 나사로 꼭 결합하여 설치해 주세요.</p>
+                            </div>
+                        </lightning-accordion-section>
+
+                    <lightning-accordion-section name="step3" label="03. 결제 및 환불">
+                        <div class="slds-p-around_small">
+                            <p><strong>1. 네이버 쿠폰 사용하기</strong></p>
+                            <br/>
+                            <p>네이버 쿠폰은 페이앤 포스만 가능합니다. 다양한 포스사와의 연동을 준비하고 있어요.</p>
+                            <p>Npay connect의 스마트 플레이스 설정에서 쿠폰이 ‘사용 중’으로 설정되어야 이용 가능합니다. <a href="javascript:void(0);">자세히 보기 ></a></p>
+                            <br/>
+                            <ul class="slds-list_dotted">
+                                <li>스마트플레이스에서 발급한 쿠폰이 나타납니다. 네이버 알림 동의 쿠폰도 설정할 수 있어요.</li>
+                                <li>결제내역 화면 하단 좌측에 [쿠폰 사용] or [내 쿠폰 보기] 버튼을 클릭하고 이용자가 로그인하면 쿠폰함으로 이동해요.</li>
+                                <li>쿠폰 클릭 후 [쿠폰 적용]을 누르면 쿠폰 사용이 가능해요.</li>
+                            </ul>
+                            <br/>
+
+                            <p><strong>2. 결제하기</strong></p>
+                            <br/>
+                            <p>Npay connect가 연결된 POS나 결제 단말기에서 [신용카드 결제], [QR/바코드결제], [통합 결제], [현금영수증] 등의 결제 관련 버튼을 눌러주세요.</p>
+                            <br/>
+                            <ul class="slds-list_dotted">
+                                <li><strong>IC/마그네틱 카드:</strong> 바로 카드를 꽂아 결제가 가능합니다.</li>
+                                <li><strong>QR결제:</strong> 네이버페이 등 가입한 간편결제 서비스나 앱카드 등의 QR/바코드 결제가 가능합니다.</li>
+                                <li><strong>삼성·애플·NFC:</strong> 삼성페이, 애플페이 등 NFC 결제가 가능합니다.</li>
+                                <li><strong>페이스사인:</strong> 네이버페이앱에서 등록한 얼굴로 결제가 가능합니다.</li>
+                                <li><strong>현금영수증:</strong> 개인/사업자 현금영수증 승인이 가능합니다.</li>
+                            </ul>
+                            <br/>
+
+                            <p><strong>3. 키워드 리뷰 작성하기</strong></p>
+                            <br/>
+                            <p>결제가 완료되면 [지금 선택할게요]를 누르고 QR을 촬영하여 ‘네이버 로그인’을 진행해 주세요.</p>
+                            <br/>
+                            <ul class="slds-list_dotted">
+                                <li>QR을 스캔한 스마트폰에서 네이버 로그인을 완료하면, 커넥트에 매장 키워드 선택 화면이 나타납니다.</li>
+                                <li>키워드는 최대 5개까지 선택할 수 있으며, 키워드를 선택하고 [선택 완료]를 눌러주면 완료됩니다.</li>
+                                <li>상세 리뷰는 스마트폰을 통해서 추가로 작성할 수 있어요.</li>
+                            </ul>
+                            <br/>
+
+                            <p><strong>4. 주문 취소/환불하기</strong></p>
+                            <br/>
+                            <p>스마트플레이스 주문 > 주문자 관리 > 주문 상세정보에서 주문취소내역을 확인하시고, 주문 취소요청을 해주세요.</p>
+                            <br/>
+                            <ul class="slds-list_dotted">
+                                <li>커넥트에 고객이 주문 시 사용한 결제수단을 다시 인증하는 화면이 나타나요. 결제수단에 따라 카드삽입 또는 스마트폰 태그를 하면 결제가 취소됩니다.</li>
+                                <li>결제가 취소되면 스마트플레이스에서 주문 상세정보 창을 다시 열어 취소된 주문을 확인해 주세요.</li>
+                            </ul>
+                        </div>
+                    </lightning-accordion-section>
+
+                <lightning-accordion-section name="step4" label="04. 설정">
+                <div class="slds-p-around_small">
+                    <p>Npay connect 설정을 위한 가이드입니다 ☺️</p>
+                    <br/>
+
+                    <p><strong>1. 설정 메뉴 진입 방법</strong></p>
+                    <br/>
+                    <ul class="slds-list_dotted">
+                        <li>Npay connect 대기 화면에서 화면을 터치하면 우측 상단에 태엽 아이콘이 나타납니다.</li>
+                        <li>관리자 비밀번호 : <strong>1784</strong>를 입력합니다. (Npay connect 고객센터 번호인 1551-1784의 뒷번호 '1784'가 관리자 비밀번호입니다. ☺️)</li>
+                    </ul>
+                    <br/>
+
+                    <p><strong>2. 설정 기능 소개</strong></p>
+                    <br/>
+                    <ul class="slds-list_dotted">
+                        <li><strong>연결 정보:</strong>
+                            <ul class="slds-is-nested">
+                                <li>매장 정보 : 매장 로그아웃 또는 초기화를 할 수 있어요.</li>
+                                <li>네이버 스마트플레이스 : 계정 변경 및 플레이스 설정을 할 수 있어요.</li>
+                                <li>인터넷 연결 : 와이파이 설정을 변경할 수 있어요.</li>
+                                <li>앱 버전 : 버전을 확인하고 최신 버전의 앱으로 업데이트를 할 수 있어요.</li>
+                            </ul>
+                        </li>
+                        <br/>
+                        <li><strong>화면 및 사운드:</strong>
+                            <ul class="slds-is-nested">
+                                <li>가로모드 : Npay connect를 가로 버전으로 사용할 수 있어요. (*준비 중인 기능이에요.)</li>
+                                <li>배경화면 : 대기화면을 변경할 수 있어요.</li>
+                                <li>밝기 : 화면 밝기를 설정할 수 있어요.</li>
+                                <li>사운드 : 사운드 볼륨과 버튼 효과음을 설정할 수 있어요.</li>
+                            </ul>
+                        </li>
+                        <br/>
+                        <li><strong>앱 지원:</strong>
+                            <ul class="slds-is-nested">
+                                <li>커넥트 정보 : 시리얼번호 등을 확인할 수 있어요.</li>
+                                <li>원격 지원 : 단말기에 문제가 생겼을 경우, 고객센터에서 원격 지원을 통해서 단말기의 상태를 바로 확인할 수 있어요.</li>
+                                <li>시스템 설정 : 단말기의 기본 설정 메뉴로 이동할 수 있어요.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <br/>
+
+                    <p><strong>3. 연결 정보 > 네이버 스마트플레이스</strong></p>
+                    <br/>
+                    <ul class="slds-list_dotted">
+                        <li>스마트플레이스 로그인을 하지 않을 경우, 로그인을 할 수 있습니다.</li>
+                        <li>로그인이 된 경우, 연결을 해제하거나 계정을 변경할 수 있습니다.</li>
+                        <li><strong>스마트플레이스 설정 변경:</strong> 결제 방식(선결제/후결제)을 선택하거나 N주문, 쿠폰, 리뷰 사용 여부를 개별적으로 설정하여 관리할 수 있습니다.</li>
+                    </ul>
+                    <br/>
+
+                    <p><strong>4. 화면 및 사운드 > 배경화면</strong></p>
+                    <br/>
+                    <ul class="slds-list_dotted">
+                        <li><strong>기본 배경화면 활용:</strong> 기본 배경화면에 텍스트를 편집하여 배경화면을 간단하게 만들 수 있습니다.</li>
+                        <br/>
+                        <li><strong>내 배경 등록:</strong>
+                            <ol class="slds-list_ordered slds-m-left_medium">
+                                <li>스마트폰으로 Npay connect에 나타난 QR코드를 촬영해 주세요.</li>
+                                <li>스마트폰에서 원하는 사진을 선택해 배경화면으로 등록해 주세요.</li>
+                                <li>등록된 배경화면을 Npay connect 기기에 즉시 적용할 수 있습니다.</li>
+                            </ol>
+                        </li>
+                    </ul>
+                </div>
+            </lightning-accordion-section>
+
+                        <lightning-accordion-section name="step5" label="05. 자주 묻는 질문">
+                <div class="slds-p-around_small">
+                    <p><strong>1. 결제 및 환불</strong></p>
+                    <br/>
+                    <ul class="slds-list_dotted">
+                        <li><strong>카드나 QR 결제가 되지 않아요:</strong> 결제 오류는 밴대리점 확인이 필요합니다. 밴대리점으로 문의해 주세요.</li>
+                        <li><strong>환불이 되지 않아요:</strong> 결제 수단과 결제일시 등을 확인하고, 영수증 등을 촬영하여 밴대리점으로 문의해 주세요.</li>
+                    </ul>
+                    <br/>
+
+                    <p><strong>2. 스마트 플레이스</strong></p>
+                    <br/>
+                    <ul class="slds-list_dotted">
+                        <li><strong>포스별 기능 사용 범위:</strong> 연동 포스에서는 모든 기능을 쓸 수 있으나, 미연동 포스에서는 현재 리뷰 기능만 가능합니다. 26년 상반기에 쿠폰, N주문 등이 추가될 예정입니다.</li>
+                        <li><strong>로그인 및 비밀번호 문제:</strong> 스마트플레이스 홈페이지 우측 상단의 로그인 버튼 하단에 있는 [비밀번호 찾기]를 이용해 주세요.</li>
+                        <li><strong>키워드 리뷰 미작성 사유:</strong> (1)리뷰 기능 OFF, (2)선결제 설정, (3)N주문 기능 사용 중 하나에 해당하면 작성이 불가합니다.</li>
+                        <li><strong>쿠폰 미노출 원인:</strong> 커넥트 설정에서 쿠폰이 '사용 중'이어야 하며, 실제 스마트플레이스 마케팅 메뉴에서 쿠폰 발행이 완료되어야 합니다.</li>
+                        <li><strong>쿠폰 사용처 및 대상:</strong> [방문·N예약·N주문]으로 설정해야 커넥트에서 사용 가능하며, 병원/약국/팝업스토어 외 업종에서 사용할 수 있습니다.</li>
+                        <li><strong>연결 해제 방법:</strong> 설정 메뉴 하단 [스마트플레이스 연결 해제 >] 버튼을 클릭하세요. 해제 시 N주문, 쿠폰, 리뷰 기능을 사용할 수 없습니다.</li>
+                    </ul>
+                    <br/>
+
+                    <p><strong>3. 리뷰 혜택</strong></p>
+                    <br/>
+                    <p>모든 Npay connect 결제 건은 리뷰 작성이 가능하며, 작성 시 고객에게 혜택이 지급됩니다.</p>
+                    <br/>
+                    <ul class="slds-list_dotted">
+                        <li><strong>작성 방법:</strong> 후결제 매장은 결제 즉시 커넥트에서 작성하며, 선결제 매장은 휴대폰 알림을 통해 상세 리뷰를 작성합니다.</li>
+                        <li><strong>적립 조건:</strong> 1일 1매장 1결제 건에 한해 1회만 적립됩니다. 리뷰 삭제 시 적립금이 회수됩니다.</li>
+                        <li><strong>로그인 방식:</strong> 네이버페이 결제(QR/삼성페이)는 별도 로그인 없이 가능하며, 그 외 수단은 QR 로그인 인증이 필요합니다.</li>
+                        <li><strong>제한사항:</strong> 본인 명의 계정 1개만 적립되며, 병의원 및 약국은 법령에 따라 포인트 혜택 지급이 불가합니다.</li>
+                    </ul>
+                    <br/>
+
+                    <p><strong>4. 기타 단말기 및 네트워크</strong></p>
+                    <br/>
+                    <ul class="slds-list_dotted">
+                        <li><strong>단말기 작동 오류:</strong> 커넥트 좌측의 전원 버튼을 길게 눌러 재부팅을 진행하세요. 현상이 반복되면 고객센터로 문의 바랍니다.</li>
+                        <li><strong>인터넷 연결 문제 해결:</strong>
+                            <ul class="slds-is-nested">
+                                <li>1안: 와이파이 상태 및 유선 LAN선 체결 여부를 확인합니다.</li>
+                                <li>2안: 유선 사용 시 설정 메뉴(1784 진입)에서 와이파이 토글을 OFF로 꺼주세요.</li>
+                                <li>3안: 시스템 설정의 [초기화 옵션]에서 모바일 네트워크 설정을 초기화한 후 재부팅하세요.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </lightning-accordion-section>
+        </lightning-accordion>
+
+        </section>
+
+        <hr class="section-divider" />
+
+        <section class="w2c-section slds-m-top_large">
+            <div class="slds-m-bottom_medium">
+                <h2 class="form-title">💬 1:1 문의하기</h2>
+                <p class="slds-text-body_small">가이드로 해결되지 않는 문제는 아래 양식을 통해 접수해 주세요.</p>
+            </div>
+
+            <div class="w2c-form-container slds-p-around_medium">
+                <form action="https://webto.salesforce.com/servlet/servlet.WebToCase?encoding=UTF-8&orgId=00DdL00000iDT0D" method="POST">
+                    <input type="hidden" name="orgid" value="00DdL00000iDT0D">
+                    <input type="hidden" name="retURL" value="https://orgfarm-b0222aee96-dev-ed.develop.my.site.com/guide/">
+
+                    <div class="slds-form-element slds-m-bottom_small">
+                        <label class="slds-form-element__label">사업자등록번호</label>
+                        <input 
+                            name="00NdL00001qLfhr" 
+                            id="00NdL00001qLfhr"
+                            type="text" 
+                            maxlength="12"
+                            class="slds-input" 
+                            placeholder="'-' 없이 10자리 입력" 
+                            required 
+                        />
+                    </div>
+
+                    <div class="slds-form-element slds-m-bottom_small">
+                        <label class="slds-form-element__label" for="name">성함</label>
+                        <input id="name" maxlength="80" name="name" type="text" class="slds-input" required />
+                    </div>
+
+                    <div class="slds-grid slds-wrap slds-gutters">
+                        <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2 slds-m-bottom_small">
+                            <label class="slds-form-element__label" for="email">이메일 주소</label>
+                            <input id="email" maxlength="80" name="email" type="email" class="slds-input" required />
+                        </div>
+                        <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2 slds-m-bottom_small">
+                            <label class="slds-form-element__label" for="phone">전화번호</label>
+                            <input id="phone" maxlength="40" name="phone" type="text" class="slds-input" />
+                        </div>
+                    </div>
+
+                <div class="slds-form-element slds-m-bottom_small">
+                    <label class="slds-form-element__label" for="type">문의 유형</label>
+                    <select id="type" name="type" class="slds-select" onchange={handleLevel1Change} required>
+                        <option value="">--유형을 선택해주세요.--</option>
+                        <option value="Hardware">하드웨어</option>
+                        <option value="Software">소프트웨어</option>
+                    </select>
+                </div>
+
+                <div class="slds-form-element slds-m-bottom_small">
+                    <label class="slds-form-element__label" for="cs_type">CS 유형</label>
+                    <select id="cs_type" name="00NdL00001pEJ3J" class="slds-select" onchange={handleLevel2Change} disabled={isLevel2Disabled} required>
+                        <option value="">--유형을 선택해주세요.--</option>
+                        <template for:each={level2Options} for:item="opt">
+                            <option key={opt.value} value={opt.value}>{opt.label}</option>
+                        </template>
+                    </select>
+                </div>
+
+                <div class="slds-form-element slds-m-bottom_small">
+                    <label class="slds-form-element__label" for="cs_detail">CS 상세 유형</label>
+                    <select id="cs_detail" name="00NdL00001pKA5N" class="slds-select" disabled={isLevel3Disabled} required>
+                        <option value="">--유형을 선택해주세요.--</option>
+                        <template for:each={level3Options} for:item="opt">
+                            <option key={opt.value} value={opt.value}>{opt.label}</option>
+                        </template>
+                    </select>
+                </div>
+
+                    <div class="slds-form-element slds-m-bottom_small">
+                        <label class="slds-form-element__label" for="subject">문의 제목</label>
+                        <input id="subject" maxlength="80" name="subject" type="text" class="slds-input" required />
+                    </div>
+
+                    <div class="slds-form-element slds-m-bottom_small">
+                        <label class="slds-form-element__label" for="description">상세 설명</label>
+                        <textarea id="description" name="description" class="slds-textarea" style="height: 120px;"></textarea>
+                    </div>
+
+                    <input type="hidden" name="external" value="1" />
+                    <button type="submit" name="submit" class="npay-submit-btn slds-m-top_medium">문의 접수하기</button>
+                </form>
+            </div>
+        </section>
+
+    </div>
+</template>

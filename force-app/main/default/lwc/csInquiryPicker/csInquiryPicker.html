@@ -1,0 +1,35 @@
+<template>
+    <lightning-card title="문의 유형을 선택해주세요" icon-name="standard:question_feed">
+        <div class="slds-p-around_medium">
+            <lightning-combobox
+                name="category"
+                label="1단계: 서비스 분류"
+                value={categoryValue}
+                options={categoryOptions}
+                onchange={handleCategoryChange}
+                required>
+            </lightning-combobox>
+
+            <template if:true={isSubCategoryVisible}>
+                <lightning-combobox
+                    name="type"
+                    label="2단계: 세부 유형"
+                    value={typeValue}
+                    options={typeOptions}
+                    onchange={handleTypeChange}
+                    class="slds-m-top_small"
+                    required>
+                </lightning-combobox>
+            </template>
+
+            <lightning-textarea
+                label="3단계: 문의 내용"
+                placeholder="상세 내용을 입력하시면 FAQ를 찾아드립니다."
+                value={description}
+                onchange={handleDescriptionChange}
+                class="slds-m-top_small"
+                required>
+            </lightning-textarea>
+        </div>
+    </lightning-card>
+</template>

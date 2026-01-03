@@ -1,0 +1,78 @@
+.npay-footer {
+    background-color: transparent;
+    color: #666;
+    padding: 40px 0;
+    font-size: 13px;
+    font-family: 'Malgun Gothic', sans-serif;
+    line-height: 1.6;
+    border-top: 1px solid #eee;
+}
+
+/* 본문 가이드 영역과 정렬을 맞추기 위한 컨테이너 */
+.footer-container {
+    max-width: 1200px; /* 메인 가이드 페이지의 너비에 맞춰 조정하세요 */
+    margin: 0 auto;
+    padding: 0 1.5rem; /* SLDS 기본 패딩과 정렬 맞춤 */
+}
+
+.footer-top {
+    margin-bottom: 20px;
+}
+
+.footer-legal-links a {
+    color: #333;
+    text-decoration: none;
+    margin-right: 20px;
+    font-weight: bold;
+}
+
+.footer-legal-links a:hover {
+    text-decoration: underline;
+}
+
+.business-info-header {
+    display: flex;
+    align-items: center;
+    color: #333;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.arrow-up {
+    margin-left: 5px;
+    font-size: 10px;
+}
+
+.info-row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.info-item {
+    margin-right: 35px;
+    display: flex;
+}
+
+.info-item .label {
+    margin-right: 10px;
+    color: #888;
+}
+
+.info-item .value {
+    color: #666;
+}
+
+.address {
+    width: 100%;
+    margin-top: 5px;
+}
+
+@media (max-width: 768px) {
+    .footer-container {
+        padding: 0 1rem;
+    }
+    .info-item {
+        width: 100%;
+        margin-bottom: 6px;
+    }
+}
